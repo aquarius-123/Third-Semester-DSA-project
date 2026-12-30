@@ -1,0 +1,6 @@
+user123|Maiz|23K-0651|3.2|1|Pending
+user123|Abrish|26K-1020|1.9|5|Pending
+user123|Hadi|25K-0327|2.9|4|Pending
+user456|Eshal|24K-0974|4|6|Approved
+user456|Arba|25K-0556|3.3|3|Approved
+user456|Aqsa|25K-0423|3|3|Pending
